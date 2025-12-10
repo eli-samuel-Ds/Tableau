@@ -2,8 +2,6 @@
 
 Este repositorio contiene un **single-file Dash app** (`netflix_dashboard_app.py`) que carga un dataset de títulos de Netflix y genera un dashboard (top directores, comparación Series vs Películas, comparativa por categorías `listed_in`).
 
-A continuación se explica **todo lo necesario** para ejecutar la aplicación localmente en Windows/Linux/Mac y para desplegarla en un servicio simple (opcional).
-
 ---
 
 ## Requisitos previos
@@ -155,3 +153,4 @@ Si encuentras errores, pega aquí el *traceback completo* y lo reviso. Si quiere
 * Versión en Streamlit o React + Plotly para integración más fácil en páginas web.
 
 ---
+
